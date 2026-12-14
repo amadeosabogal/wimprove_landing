@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104.643" height="104.644" viewBox="0 0 104.643 104.644">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ff5b00;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="calidad-5" transform="translate(-1337.339 -5410.463)">
+    <path id="Trazado_13652" data-name="Trazado 13652" class="cls-1" d="M1434.846,1688.474l-26.8,26.8a25.52,25.52,0,0,1-36.092,0l-26.8-26.8a25.519,25.519,0,0,1,0-36.091l26.8-26.8a25.524,25.524,0,0,1,36.092,0l26.8,26.8a25.519,25.519,0,0,1,0,36.091" transform="translate(-0.339 3792.357)"/>
+    <g id="Grupo_4597" data-name="Grupo 4597" transform="translate(462.109 4456.615)">
+      <g id="Grupo_4590" data-name="Grupo 4590">
+        <path id="Trazado_13832" data-name="Trazado 13832" class="cls-2" d="M936.2,1004.757l-3.795-3.794,1.166-1.166,2.629,2.63,5.265-5.265,1.166,1.166Z"/>
+      </g>
+      <g id="Grupo_4591" data-name="Grupo 4591">
+        <path id="Trazado_13833" data-name="Trazado 13833" class="cls-2" d="M935.866,1030.488H914.894l-8.2-7.683v-28.8h21.67a10.88,10.88,0,1,1,9.159,16.752,8.694,8.694,0,0,1-2.406-.269l-.27-.064c-4.033-1.393-6.537-3.83-7.517-7.27H911.662v-1.648h16.974l.143.645c.709,3.186,2.907,5.437,6.533,6.693l.2.044a7.179,7.179,0,0,0,2.01.22,9.232,9.232,0,1,0-7.984-13.865l-.238.41H908.346v26.435l7.2,6.75h18.672v-14.871h1.648Z"/>
+      </g>
+      <g id="Grupo_4592" data-name="Grupo 4592">
+        <rect id="Rectángulo_1021" data-name="Rectángulo 1021" class="cls-2" width="19.483" height="1.648" transform="translate(911.662 1006.835)"/>
+      </g>
+      <g id="Grupo_4593" data-name="Grupo 4593">
+        <rect id="Rectángulo_1022" data-name="Rectángulo 1022" class="cls-2" width="19.483" height="1.648" transform="translate(911.662 1011.565)"/>
+      </g>
+      <g id="Grupo_4594" data-name="Grupo 4594">
+        <rect id="Rectángulo_1023" data-name="Rectángulo 1023" class="cls-2" width="12.173" height="1.648" transform="translate(918.973 1016.403)"/>
+      </g>
+      <g id="Grupo_4595" data-name="Grupo 4595">
+        <rect id="Rectángulo_1024" data-name="Rectángulo 1024" class="cls-2" width="12.173" height="1.648" transform="translate(918.973 1021.617)"/>
+      </g>
+      <g id="Grupo_4596" data-name="Grupo 4596">
+        <path id="Trazado_13834" data-name="Trazado 13834" class="cls-2" d="M916.044,1029.664H914.4v-6.393h-6.874v-1.648h8.522Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
